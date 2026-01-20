@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+}
+:root {
+    --primary-color: #8B5E3C; 
+    --bg-color: #fdfaf5;
+    --text-color: #333;
+}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+header {
+    background-color: #8B5E3C;
+    color: white;
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000; 
+    background-color: #8B5E3C; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+.logo h1 {
+    margin: 0;
+    font-size: 50px;
+    letter-spacing: 2px;
+}
+.logo p {
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 50px;
+    font-style: italic;
+    opacity: 0.8;
+}
+nav ul {
+    list-style: none;
+    padding: 10px 0; 
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px; 
+    background-color: white;
+}
+nav a {
+    color: #8B5E3C; 
+    text-decoration: none;
+    font-weight: 500; 
+    font-size: 15px;
+    transition: color 0.3s ease;
+    text-transform: none;
+}
+nav a:hover {
+    color: #ffd700; 
+}
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.hero h2{
+    margin-bottom: 10px;
+}
+.hero p{
+    margin-bottom: 30px;
+}
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+.section-title {
+    border-left: 5px solid var(--primary-color);
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    position: relative;
+}
+.badge {
+    background: #e74c3c;
+    color: white;
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    position: absolute;
+    top: 10px; right: 10px;
+}
+.price {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+.combo-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+.combo-table th {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px;
+}
+.combo-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+.combo-table tbody tr:hover{
+    background-color: beige;
+}
+.card {
+    position: relative;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    overflow: hidden; 
+    transition: all 0.3s ease;
+    cursor: pointer;
+    z-index: 1; 
+}
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(139, 94, 60, 0.9); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    z-index: 10;
+}
+.btn-detail {
+    color: white;
+    border: 2px solid white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+.card:hover .overlay {
+    opacity: 1;
+    visibility: visible;
+}
+.card:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.testimonial-card {
+    border: 1px solid #f0f0f0;
+    transition: transform 0.3s ease;
+}
+.testimonial-card:hover {
+    transform: translateY(-5px);
+}
+.customer-info {
+    margin-bottom: 10px;
+}
+.rating {
+    color: #f1c40f; 
+    font-size: 14px;
+    margin-top: 5px;
+}
+.comment {
+    font-style: italic;
+    color: #555;
+}
+@media (max-width: 600px) {
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+}
+.booking-form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+input, select, textarea {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+.btn-submit {
+    width: 100%;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 25px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+footer {
+    background: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+}
